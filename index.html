@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ficha de Emprego - Saúde</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="form-container">
+    <h1>Ficha de Emprego - Área da Saúde</h1>
+    <form id="formEmprego">
+      <!-- Endereço e Identificação -->
+      <label for="nome">Nome completo:</label>
+      <input type="text" id="nome" required />
+
+      <label for="cidade">Cidade:</label>
+      <input type="text" id="cidade" required />
+
+      <label for="bairro">Bairro:</label>
+      <input type="text" id="bairro" required />
+
+      <label for="rua">Rua:</label>
+      <input type="text" id="rua" required />
+
+      <label for="numero">Número:</label>
+      <input type="text" id="numero" required />
+
+      <label for="complemento">Complemento:</label>
+      <input type="text" id="complemento" />
+
+      <!-- Contato -->
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" required />
+
+      <label for="telefone">Telefone:</label>
+      <input type="tel" id="telefone" required />
+
+      <!-- Profissional -->
+      <label for="especialidade">Especialidade:</label>
+      <select id="especialidade" required>
+        <option value="">Selecione...</option>
+        <option value="medico">Médico(a)</option>
+        <option value="enfermeiro">Enfermeiro(a)</option>
+        <option value="psicologo">Psicólogo(a)</option>
+        <option value="fisioterapeuta">Fisioterapeuta</option>
+        <option value="outro">Outro</option>
+      </select>
+
+      <label for="experiencia">Experiência (anos):</label>
+      <input type="number" id="experiencia" min="0" required />
+
+      <label for="disponibilidade">Disponibilidade:</label>
+      <textarea id="disponibilidade" rows="3" required></textarea>
+
+      <label for="local">Deseja trabalhar em:</label>
+      <select id="local" required>
+        <option value="">Selecione...</option>
+        <option value="clinica">Clínica</option>
+        <option value="posto">Posto de Saúde</option>
+        <option value="hospital">Hospital</option>
+      </select>
+
+      <!-- Idiomas e Cursos -->
+      <label for="idiomas">Fala outras línguas?</label>
+      <input type="text" id="idiomas" placeholder="Ex: Inglês, Espanhol" />
+
+      <label for="cursos">Cursos complementares:</label>
+      <textarea id="cursos" rows="2" placeholder="Cursos, workshops, formações..."></textarea>
+
+      <!-- Escolaridade -->
+      <label for="ensinoMedio">Ensino médio completo?</label>
+      <select id="ensinoMedio" required>
+        <option value="">Selecione...</option>
+        <option value="sim">Sim</option>
+        <option value="nao">Não</option>
+      </select>
+
+      <label for="posGraduacao">Possui pós-graduação?</label>
+      <select id="posGraduacao" required onchange="mostrarCampoPos()">
+        <option value="">Selecione...</option>
+        <option value="sim">Sim</option>
+        <option value="nao">Não</option>
+      </select>
+
+      <div id="campoPos" style="display: none;">
+        <label for="qualPos">Qual pós-graduação?</label>
+        <input type="text" id="qualPos" />
+      </div>
+
+      <button type="submit">Enviar</button>
+    </form>
+    <div id="mensagem"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

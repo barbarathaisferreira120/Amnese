@@ -1,0 +1,70 @@
+/* Fundo azul escuro com imagem */
+body {
+  margin: 0;
+  padding: 0;
+  background: #002b4f url('imagens/linta-de-verificacao-medica-formulario-verificacao-de-saude-na-area-de-transferencia_177006-199.avif') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Arial Black', Arial, sans-serif;
+}
+
+/* Container do formulário */
+.form-container {
+  background-color: rgba(255, 255, 255, 0.95);
+  max-width: 650px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  color: #004f76;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+/* Estilo dos campos */
+form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  font-family: Arial, sans-serif;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Botão */
+button {
+  margin-top: 25px;
+  width: 100%;
+  padding: 12px;
+  background-color: #004f76;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-family: 'Arial Black', Arial, sans-serif;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #003552;
+}
+
+/* Mensagem de sucesso */
+#mensagem {
+  margin-top: 20px;
+  text-align: center;
+  color: green;
+  font-weight: bold;
+}
